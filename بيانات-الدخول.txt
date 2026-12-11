@@ -1,0 +1,6 @@
+بيانات دخول لوحة ARAFAT LIKE
+اسم المستخدم: admin
+كلمة المرور: p2Ldrq789oOFDeUTvsNt
+
+احتفظ بهذه البيانات في مكان آمن ولا تشاركها.
+عند النشر على Vercel، يفضل ضبط ADMIN_USERNAME وADMIN_PASSWORD وFLASK_SECRET_KEY كمتغيرات Environment Variables ثم إعادة النشر.
